@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012500-C74B-RedOrderCopyOrBlueTriangleAtOmegaToOmegaSquared",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b13219637329aea1cbe0c7cb5ab1994ae863c118ab9b19750f0a6f1ddb669b3a",
+      "source": {
+        "revision": "034c608bca04de7ca99170051b33818eb48ab7af",
+        "path": "README.md",
+        "sha256": "52d473bc4bc2f5de7e86045395a8a146ebbd93d1137ef8bd1fc4e2da2b35772e",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős, 1982, page 75, chapter V, section 1, equation (1), and the immediately following request for proof or disproof",
+        "prior_credit": "The Erdős Problems index credits Rene Schipperus and Carl Darby with independent positive answers. The indexed location in Schipperus’s paper is Theorem 28.\nErdős 问题网站将两个独立的正面解答分别归功于 Rene Schipperus 和 Carl Darby，并将 Schipperus 的结果定位到定理 28。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\alpha=\\omega^{(\\omega^2)}$. Does every red–blue coloring of the unordered pairs of vertices admit either a red homogeneous subset of order type $\\alpha$ or a blue triangle? Equivalently, is $\\alpha\\to(\\alpha,3)^2$?",
+          "title": "Erdős Problem 591 on a red ordered copy or a blue triangle at omega to the omega squared",
+          "value": "This isolates the explicit case that Erdős asked to prove or disprove and fixes the exponent as the ordinal square of omega."
+        },
+        "zh": {
+          "statement": "令 $\\alpha=\\omega^{(\\omega^2)}$。任意将顶点的无序对染成红色或蓝色，是否必有一个序型为 $\\alpha$ 的红色齐次子集，或一个蓝色三角形？等价地，是否有 $\\alpha\\to(\\alpha,3)^2$？",
+          "title": "Erdős 第 591 题的红色同序型子集或蓝色三角形",
+          "value": "单独登记 Erdős 明确要求证明或否证的情形，并将指数固定为欧米伽的序数平方。"
+        }
+      }
+    }
+  }
 }
